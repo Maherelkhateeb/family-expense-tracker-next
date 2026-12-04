@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "fxUpdatedAt": null,
   "goldUpdatedAt": null,
-  "globalGoldUpdatedAt": "2026-12-03T04:09:46+00:00",
-  "updatedAt": "2026-12-03T04:10:09.641214+00:00",
-  "checkedAt": "2026-12-03T04:10:09.641214+00:00",
+  "globalGoldUpdatedAt": "2026-12-04T05:28:44+00:00",
+  "updatedAt": "2026-12-04T05:29:01.605518+00:00",
+  "checkedAt": "2026-12-04T05:29:01.605518+00:00",
   "sourceTimeNote": "وقت التحقق منفصل عن وقت السعر؛ الوقت غير المعلن من المصدر يظل غير معلن",
-  "lastUpdateHuman": "2026-12-03 06:10 AM بتوقيت القاهرة",
-  "lastCheckedHuman": "2026-12-03 06:10 AM بتوقيت القاهرة",
+  "lastUpdateHuman": "2026-12-04 07:29 AM بتوقيت القاهرة",
+  "lastCheckedHuman": "2026-12-04 07:29 AM بتوقيت القاهرة",
   "provider": "Ta3weem / بنك مصر / مركز المعلومات IDSC",
   "rateMode": "official",
   "fxProvider": "Ta3weem / بنك مصر",
@@ -16,41 +16,41 @@
     "USD": {
       "code": "USD",
       "name": "دولار أمريكي",
-      "buy": 53.88,
-      "sell": 53.98,
-      "chg": "0.166%",
+      "buy": 53.87,
+      "sell": 53.97,
+      "chg": "0%",
       "bank": "بنك مصر (مباشر تعويم)"
     },
     "SAR": {
       "code": "SAR",
       "name": "ريال سعودي",
       "buy": 14.28,
-      "sell": 14.38,
-      "chg": "0.167%",
+      "sell": 14.37,
+      "chg": "0%",
       "bank": "بنك مصر (مباشر تعويم)"
     },
     "EUR": {
       "code": "EUR",
       "name": "يورو أوروبي",
-      "buy": 58.47,
-      "sell": 58.69,
-      "chg": "0.642%",
+      "buy": 58.24,
+      "sell": 58.53,
+      "chg": "0%",
       "bank": "بنك مصر (مباشر تعويم)"
     },
     "AED": {
       "code": "AED",
       "name": "درهم إماراتي",
-      "buy": 14.66,
+      "buy": 14.65,
       "sell": 14.7,
-      "chg": "0.172%",
+      "chg": "0%",
       "bank": "بنك مصر (مباشر تعويم)"
     },
     "KWD": {
       "code": "KWD",
       "name": "دينار كويتي",
-      "buy": 171.05,
-      "sell": 174.72,
-      "chg": "0.166%",
+      "buy": 171.02,
+      "sell": 174.41,
+      "chg": "0%",
       "bank": "بنك مصر (مباشر تعويم)"
     }
   },
@@ -89,6 +89,6 @@
       "source": "مركز المعلومات IDSC / الصاغة",
       "sourceUpdatedAt": null
     },
-    "goldOunceUSD": 3667.78
+    "goldOunceUSD": 3665.92
   }
 }
