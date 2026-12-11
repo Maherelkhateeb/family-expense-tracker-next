@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "fxUpdatedAt": null,
   "goldUpdatedAt": null,
-  "globalGoldUpdatedAt": null,
-  "updatedAt": "2026-12-10T11:28:08.968900+00:00",
-  "checkedAt": "2026-12-10T11:28:08.968900+00:00",
+  "globalGoldUpdatedAt": "2026-12-11T04:40:24+00:00",
+  "updatedAt": "2026-12-11T04:40:49.044978+00:00",
+  "checkedAt": "2026-12-11T04:40:49.044978+00:00",
   "sourceTimeNote": "وقت التحقق منفصل عن وقت السعر؛ الوقت غير المعلن من المصدر يظل غير معلن",
-  "lastUpdateHuman": "2026-12-10 01:28 PM بتوقيت القاهرة",
-  "lastCheckedHuman": "2026-12-10 01:28 PM بتوقيت القاهرة",
+  "lastUpdateHuman": "2026-12-11 06:40 AM بتوقيت القاهرة",
+  "lastCheckedHuman": "2026-12-11 06:40 AM بتوقيت القاهرة",
   "provider": "Ta3weem / بنك مصر / مركز المعلومات IDSC",
   "rateMode": "official",
   "fxProvider": "Ta3weem / بنك مصر",
@@ -16,41 +16,41 @@
     "USD": {
       "code": "USD",
       "name": "دولار أمريكي",
-      "buy": 54.23,
-      "sell": 54.33,
-      "chg": "0.314%",
+      "buy": 54.19,
+      "sell": 54.29,
+      "chg": "0.240%",
       "bank": "بنك مصر (مباشر تعويم)"
     },
     "SAR": {
       "code": "SAR",
       "name": "ريال سعودي",
-      "buy": 14.38,
-      "sell": 14.46,
-      "chg": "0.287%",
+      "buy": 14.36,
+      "sell": 14.45,
+      "chg": "0.227%",
       "bank": "بنك مصر (مباشر تعويم)"
     },
     "EUR": {
       "code": "EUR",
       "name": "يورو أوروبي",
-      "buy": 58.82,
-      "sell": 59.2,
-      "chg": "0.544%",
+      "buy": 58.54,
+      "sell": 59.16,
+      "chg": "0.470%",
       "bank": "بنك مصر (مباشر تعويم)"
     },
     "AED": {
       "code": "AED",
       "name": "درهم إماراتي",
-      "buy": 14.75,
-      "sell": 14.79,
-      "chg": "0.313%",
+      "buy": 14.74,
+      "sell": 14.78,
+      "chg": "0.240%",
       "bank": "بنك مصر (مباشر تعويم)"
     },
     "KWD": {
       "code": "KWD",
       "name": "دينار كويتي",
-      "buy": 172.16,
-      "sell": 175.57,
-      "chg": "0.314%",
+      "buy": 172.03,
+      "sell": 175.44,
+      "chg": "0.240%",
       "bank": "بنك مصر (مباشر تعويم)"
     }
   },
@@ -89,6 +89,6 @@
       "source": "مركز المعلومات IDSC / الصاغة",
       "sourceUpdatedAt": null
     },
-    "goldOunceUSD": null
+    "goldOunceUSD": 3652.39
   }
 }
