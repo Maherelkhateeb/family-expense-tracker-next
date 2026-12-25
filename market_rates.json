@@ -2,12 +2,12 @@
   "schemaVersion": 2,
   "fxUpdatedAt": null,
   "goldUpdatedAt": null,
-  "globalGoldUpdatedAt": "2026-12-25T08:44:41+00:00",
-  "updatedAt": "2026-12-25T08:45:11.135363+00:00",
-  "checkedAt": "2026-12-25T08:45:11.135363+00:00",
+  "globalGoldUpdatedAt": "2026-12-25T16:20:42+00:00",
+  "updatedAt": "2026-12-25T16:21:03.820632+00:00",
+  "checkedAt": "2026-12-25T16:21:03.820632+00:00",
   "sourceTimeNote": "وقت التحقق منفصل عن وقت السعر؛ الوقت غير المعلن من المصدر يظل غير معلن",
-  "lastUpdateHuman": "2026-12-25 10:45 AM بتوقيت القاهرة",
-  "lastCheckedHuman": "2026-12-25 10:45 AM بتوقيت القاهرة",
+  "lastUpdateHuman": "2026-12-25 06:21 PM بتوقيت القاهرة",
+  "lastCheckedHuman": "2026-12-25 06:21 PM بتوقيت القاهرة",
   "provider": "Ta3weem / بنك مصر / مركز المعلومات IDSC",
   "rateMode": "official",
   "fxProvider": "Ta3weem / بنك مصر",
@@ -26,13 +26,13 @@
       "name": "ريال سعودي",
       "buy": 14.27,
       "sell": 14.37,
-      "chg": "0%",
+      "chg": "0.035%",
       "bank": "بنك مصر (مباشر تعويم)"
     },
     "EUR": {
       "code": "EUR",
       "name": "يورو أوروبي",
-      "buy": 57.45,
+      "buy": 57.58,
       "sell": 57.75,
       "chg": "0%",
       "bank": "بنك مصر (مباشر تعويم)"
@@ -89,6 +89,6 @@
       "source": "مركز المعلومات IDSC / الصاغة",
       "sourceUpdatedAt": null
     },
-    "goldOunceUSD": 3638.1
+    "goldOunceUSD": 3636.99
   }
 }
